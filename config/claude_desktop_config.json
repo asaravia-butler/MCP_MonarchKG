@@ -1,0 +1,55 @@
+{
+  "_comment": "Example Claude Desktop MCP configuration for the Monarch KG MCP server.",
+  "_instructions": "Copy the mcpServers entries below into your claude_desktop_config.json.",
+  "mcpServers": {
+
+    "monarch-hosted": {
+      "_comment": "Connect to the Monarch Initiative's publicly-hosted Neo4j instance (no auth required).",
+      "command": "uvx",
+      "args": [
+        "mcp-monarchkg"
+      ],
+      "env": {
+        "NEO4J_URI": "neo4j+s://neo4j.monarchinitiative.org:7687",
+        "NEO4J_USERNAME": "",
+        "NEO4J_PASSWORD": "",
+        "NEO4J_DATABASE": "neo4j",
+        "INSTRUCTIONS": "Query the Monarch KG, a biomedical knowledge graph integrating genes, sequence variants, diseases, phenotypes, biological processes, molecular activities, anatomical entities, chemical entities, and their complex relationships such as gene-disease associations, genetic variants linked to phenotypes, gene expression patterns, protein interactions, and pathway information. The graph follows the Biolink Model schema and is stored in Neo4j. Data sources include Alliance, BGee, BioGRID, CTD, GO, HPOA, NCBI, Panther, Reactome, STRING, ZFIN, and 33+ others."
+      }
+    },
+
+    "monarch-local": {
+      "_comment": "Connect to a local Monarch KG Neo4j instance. See docs/local_setup.md for setup.",
+      "command": "uvx",
+      "args": [
+        "mcp-monarchkg"
+      ],
+      "env": {
+        "NEO4J_URI": "neo4j://localhost:7687",
+        "NEO4J_USERNAME": "neo4j",
+        "NEO4J_PASSWORD": "your_password_here",
+        "NEO4J_DATABASE": "neo4j",
+        "INSTRUCTIONS": "Query the local Monarch KG Neo4j instance containing biomedical knowledge including genes, diseases, phenotypes, pathways, and their relationships following the Biolink Model."
+      }
+    },
+
+    "monarch-local-dev": {
+      "_comment": "Use for local development/testing of the MCP server code itself.",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/absolute/path/to/MCP_MonarchKG",
+        "mcp-monarchkg"
+      ],
+      "env": {
+        "NEO4J_URI": "neo4j+s://neo4j.monarchinitiative.org:7687",
+        "NEO4J_USERNAME": "",
+        "NEO4J_PASSWORD": "",
+        "NEO4J_DATABASE": "neo4j",
+        "INSTRUCTIONS": "Query the Monarch KG for biomedical knowledge including genes, diseases, phenotypes, biological processes, molecular activities, anatomical entities, and chemical entities."
+      }
+    }
+
+  }
+}

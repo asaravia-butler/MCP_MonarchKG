@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/mcp-server.json",
+  "name": "MCP Monarch KG",
+  "description": "A Model Context Protocol server for querying the Monarch Initiative Knowledge Graph (Monarch KG) - a biomedical knowledge graph integrating genes, diseases, phenotypes, pathways, and their relationships across species using the Biolink Model.",
+  "author": "YOUR_USERNAME",
+  "license": "BSD-3-Clause",
+  "homepage": "https://github.com/YOUR_USERNAME/MCP_MonarchKG",
+  "repository": "https://github.com/YOUR_USERNAME/MCP_MonarchKG",
+  "keywords": ["biomedical", "knowledge-graph", "monarch-initiative", "neo4j", "phenotype", "disease", "gene", "biolink"],
+  "categories": ["science", "research", "bioinformatics"]
+}
