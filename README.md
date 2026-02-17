@@ -106,7 +106,7 @@ Once published to PyPI, use `uvx` for zero-install execution:
 ### Option 2: Install from Source (Development / Local KG)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MCP_MonarchKG.git
+git clone https://github.com/asaravia-butler/MCP_MonarchKG.git
 cd MCP_MonarchKG
 uv sync
 ```
@@ -308,7 +308,7 @@ cd monarch-neo4j
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MCP_MonarchKG.git
+git clone https://github.com/asaravia-butler/MCP_MonarchKG.git
 cd MCP_MonarchKG
 uv sync --dev
 ```
@@ -400,9 +400,9 @@ If you use data from the Monarch KG in your research, please cite:
 @software{mcp_monarchkg,
   title={MCP Monarch KG Server: A Model Context Protocol server for the
          Monarch Initiative Knowledge Graph},
-  author={YOUR NAME HERE},
-  year={2025},
-  url={https://github.com/YOUR_USERNAME/MCP_MonarchKG}
+  author={Amanda M. Saravia-Butler},
+  year={2026},
+  url={https://github.com/asaravia-butler/MCP_MonarchKG}
 }
 ```
 
@@ -437,4 +437,4 @@ The Monarch KG data is publicly available under terms specified by the Monarch I
 
 ---
 
-*For issues, questions, or contributions, please visit the [GitHub repository](https://github.com/YOUR_USERNAME/MCP_MonarchKG).*
+*For issues, questions, or contributions, please visit the [GitHub repository](https://github.com/asaravia-butler/MCP_MonarchKG).*
